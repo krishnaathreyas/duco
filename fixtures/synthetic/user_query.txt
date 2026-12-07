@@ -1,0 +1,9 @@
+[SYNTHETIC TEST FIXTURE — HOUSEHOLD COORDINATION REQUEST]
+
+Hello DuCO-Agent,
+
+My husband Aarav Sen and I (Priya Sen) live in Mumbai and both have corporate health insurance policies through our employers (Insurance Plan A with Insurer 1 where Priya is primary policyholder and Aarav is dependent; Insurance Plan B with Insurer 2 where Aarav is primary policyholder and Priya is dependent).
+
+We need help coordinating dual coverage for two medical events:
+1. Aarav has an upcoming ACL reconstruction and medial meniscectomy surgery (estimated Rs. 4,50,000) following his knee MRI. Please determine primary and secondary insurers, check pre-authorization requirements, generate separate pre-authorization letters for both insurers, and minimize our valid out-of-pocket costs.
+2. Priya recently completed physical therapy sessions for chronic back pain and has an unpaid invoice of Rs. 30,000 without CPT or ICD-10 codes listed. Please review the clinic invoice, flag any missing coding/clinical details, prepare claim-supporting documentation, and explain our complete financial outcome.

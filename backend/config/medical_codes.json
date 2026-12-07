@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "source": "Verified Local Curated Reference Table (ICD-10-CM & CPT illustrative subset)",
+    "note": "Candidate codes returned by lookup tools must be marked as inferred candidates requiring clinical/human verification when not explicitly stated in source documents."
+  },
+  "icd10": [
+    {
+      "code": "S83.519A",
+      "description": "Sprain of unspecified anterior cruciate ligament of unspecified knee, initial encounter (Complete ACL tear)",
+      "keywords": ["anterior cruciate ligament", "acl tear", "complete tear of the anterior cruciate ligament", "acl rupture", "acl reconstruction"],
+      "category": "ORTHOPEDIC_KNEE"
+    },
+    {
+      "code": "S83.249A",
+      "description": "Other tear of medial meniscus, current injury, unspecified knee, initial encounter",
+      "keywords": ["medial meniscus tear", "tear of medial meniscus", "meniscal tear", "meniscectomy"],
+      "category": "ORTHOPEDIC_KNEE"
+    },
+    {
+      "code": "M54.50",
+      "description": "Low back pain, unspecified",
+      "keywords": ["chronic back pain", "lower back pain", "low back pain", "lumbar pain", "back pain"],
+      "category": "MUSCULOSKELETAL_SPINE"
+    },
+    {
+      "code": "M54.59",
+      "description": "Other low back pain",
+      "keywords": ["mechanical back pain", "chronic lumbar strain"],
+      "category": "MUSCULOSKELETAL_SPINE"
+    }
+  ],
+  "cpt": [
+    {
+      "code": "29888",
+      "description": "Arthroscopically aided anterior cruciate ligament repair/augmentation or reconstruction",
+      "keywords": ["acl reconstruction", "arthroscopically aided acl", "anterior cruciate ligament reconstruction"],
+      "service_type": "INPATIENT_SURGERY"
+    },
+    {
+      "code": "29881",
+      "description": "Arthroscopy, knee, surgical; with meniscectomy (medial OR lateral, including any meniscal shaving)",
+      "keywords": ["knee arthroscopy with meniscectomy", "meniscectomy", "arthroscopy meniscectomy"],
+      "service_type": "INPATIENT_SURGERY"
+    },
+    {
+      "code": "97161",
+      "description": "Physical therapy evaluation: low complexity",
+      "keywords": ["physical therapy evaluation", "pt evaluation", "pt eval", "initial pt assessment", "physiotherapy evaluation"],
+      "service_type": "OUTPATIENT_PT"
+    },
+    {
+      "code": "97110",
+      "description": "Therapeutic procedure, 1 or more areas, each 15 minutes; therapeutic exercises to develop strength and endurance, range of motion and flexibility",
+      "keywords": ["therapeutic exercises", "physical therapy sessions", "physiotherapy", "pt sessions", "rehab exercises", "chronic back pain"],
+      "service_type": "OUTPATIENT_PT"
+    }
+  ]
+}

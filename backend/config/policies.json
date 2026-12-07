@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "is_mock": true,
+    "disclaimer": "ILLUSTRATIVE MOCK POLICIES ONLY. These configurations simulate corporate health insurance contracts for DuCO-Agent testing and demonstration and do not represent real insurer contracts.",
+    "currency": "INR"
+  },
+  "default_scenario": "default_mumbai_dual",
+  "policies": {
+    "PLAN-A-INS1": {
+      "policy_id": "PLAN-A-INS1",
+      "plan_name": "Insurance Plan A — Horizon Corporate Care",
+      "insurer_id": "INSURER_1",
+      "insurer_name": "Insurer 1 (Horizon Health Assurance)",
+      "is_mock": true,
+      "primary_policyholder": {
+        "patient_id": "PAT-PRIYA",
+        "name": "Priya Sen",
+        "dob": "1991-06-14",
+        "employer": "FinEdge Solutions Pvt. Ltd., Mumbai",
+        "member_id": "INS1-PRI-88412"
+      },
+      "dependents": [
+        {
+          "patient_id": "PAT-AARAV",
+          "name": "Aarav Sen",
+          "relationship": "Spouse",
+          "dob": "1990-02-21",
+          "member_id": "INS1-DEP-88413"
+        }
+      ],
+      "network_status": "IN_NETWORK",
+      "annual_deductible": "25000.00",
+      "deductible_satisfied_ytd": {
+        "PAT-PRIYA": "15000.00",
+        "PAT-AARAV": "0.00"
+      },
+      "coinsurance_insurer_share": "0.80",
+      "coinsurance_patient_share": "0.20",
+      "copayments": {
+        "INPATIENT_SURGERY": "0.00",
+        "OUTPATIENT_PT": "500.00"
+      },
+      "annual_maximum": "500000.00",
+      "benefit_used_ytd": {
+        "PAT-PRIYA": "0.00",
+        "PAT-AARAV": "0.00"
+      },
+      "coordination_rules": {
+        "order_rule": "employee_over_dependent",
+        "secondary_cob_method": "remaining_cost_sharing",
+        "deductible_rollover_rule": "partial_credit",
+        "deductible_credit_ratio": "0.50",
+        "max_combined_payment_rule": "up_to_allowed_expense",
+        "requires_primary_eob": true
+      },
+      "authorization_rules": {
+        "requires_preauth_for_surgery": true,
+        "requires_preauth_for_outpatient_pt": false,
+        "pt_requires_cpt_verification": true,
+        "pt_max_sessions_without_review": 12
+      },
+      "procedure_coverage": {
+        "29888": {
+          "description": "Arthroscopically aided ACL reconstruction",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": true
+        },
+        "29881": {
+          "description": "Knee arthroscopy with meniscectomy",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": true
+        },
+        "97161": {
+          "description": "Physical therapy evaluation: low complexity",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": false
+        },
+        "97110": {
+          "description": "Therapeutic exercises",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": false
+        }
+      },
+      "exclusions": [
+        "Experimental or investigational implants",
+        "Non-medical administrative fees",
+        "Cosmetic procedures"
+      ]
+    },
+    "PLAN-B-INS2": {
+      "policy_id": "PLAN-B-INS2",
+      "plan_name": "Insurance Plan B — Apex Shield Group Mediclaim",
+      "insurer_id": "INSURER_2",
+      "insurer_name": "Insurer 2 (Apex Shield General Insurance)",
+      "is_mock": true,
+      "primary_policyholder": {
+        "patient_id": "PAT-AARAV",
+        "name": "Aarav Sen",
+        "dob": "1990-02-21",
+        "employer": "NovaCloud Technologies India, Mumbai",
+        "member_id": "INS2-AAR-55201"
+      },
+      "dependents": [
+        {
+          "patient_id": "PAT-PRIYA",
+          "name": "Priya Sen",
+          "relationship": "Spouse",
+          "dob": "1991-06-14",
+          "member_id": "INS2-DEP-55202"
+        }
+      ],
+      "network_status": "IN_NETWORK",
+      "annual_deductible": "25000.00",
+      "deductible_satisfied_ytd": {
+        "PAT-AARAV": "5000.00",
+        "PAT-PRIYA": "0.00"
+      },
+      "coinsurance_insurer_share": "0.80",
+      "coinsurance_patient_share": "0.20",
+      "copayments": {
+        "INPATIENT_SURGERY": "0.00",
+        "OUTPATIENT_PT": "500.00"
+      },
+      "annual_maximum": "300000.00",
+      "benefit_used_ytd": {
+        "PAT-AARAV": "0.00",
+        "PAT-PRIYA": "0.00"
+      },
+      "coordination_rules": {
+        "order_rule": "employee_over_dependent",
+        "secondary_cob_method": "standard_cob",
+        "deductible_rollover_rule": "no_credit",
+        "deductible_credit_ratio": "0.00",
+        "max_combined_payment_rule": "up_to_allowed_expense",
+        "requires_primary_eob": true
+      },
+      "authorization_rules": {
+        "requires_preauth_for_surgery": true,
+        "requires_preauth_for_outpatient_pt": false,
+        "pt_requires_cpt_verification": true,
+        "pt_max_sessions_without_review": 10
+      },
+      "procedure_coverage": {
+        "29888": {
+          "description": "Arthroscopically aided ACL reconstruction",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": true
+        },
+        "29881": {
+          "description": "Knee arthroscopy with meniscectomy",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": true
+        },
+        "97161": {
+          "description": "Physical therapy evaluation: low complexity",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": false
+        },
+        "97110": {
+          "description": "Therapeutic exercises",
+          "covered": true,
+          "allowed_ratio": "1.00",
+          "requires_preauth": false
+        }
+      },
+      "exclusions": [
+        "Experimental procedures",
+        "Self-inflicted injuries",
+        "Non-prescribed wellness therapies"
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "scenario_id": "default_mumbai_dual",
+      "name": "Baseline Case — Aarav ACL Surgery & Priya PT",
+      "description": "Default illustrative dual-coverage configuration: Plan B (₹3L max) primary for Aarav with 50% secondary deductible credit under Plan A; Plan A primary for Priya with ₹10k remaining deductible and ₹500 PT copay.",
+      "overrides": {}
+    },
+    {
+      "scenario_id": "deductible_satisfied",
+      "name": "Scenario 1 — Deductibles Already Satisfied YTD",
+      "description": "Both Aarav and Priya have fully satisfied their ₹25,000 annual deductibles prior to these claims.",
+      "overrides": {
+        "PLAN-A-INS1": {
+          "deductible_satisfied_ytd": {"PAT-PRIYA": "25000.00", "PAT-AARAV": "25000.00"}
+        },
+        "PLAN-B-INS2": {
+          "deductible_satisfied_ytd": {"PAT-AARAV": "25000.00", "PAT-PRIYA": "25000.00"}
+        }
+      }
+    },
+    {
+      "scenario_id": "no_secondary_deductible_credit",
+      "name": "Scenario 2 — Secondary Denies Deductible Credit (Carve-Out)",
+      "description": "Plan A applies strict carve-out coordination and grants zero credit for the deductible satisfied under Primary Plan B.",
+      "overrides": {
+        "PLAN-A-INS1": {
+          "coordination_rules": {
+            "deductible_rollover_rule": "no_credit",
+            "deductible_credit_ratio": "0.00",
+            "secondary_cob_method": "carve_out"
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "meniscectomy_excluded",
+      "name": "Scenario 3 — Meniscectomy (CPT 29881) Excluded Under Primary",
+      "description": "Primary Plan B excludes CPT 29881 (₹1,00,000) as bundled/non-covered while Plan A covers it, testing non-covered adjustment math.",
+      "overrides": {
+        "PLAN-B-INS2": {
+          "procedure_coverage": {
+            "29881": {"covered": false, "allowed_ratio": "0.00", "requires_preauth": true}
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "lower_allowed_fee_schedule",
+      "name": "Scenario 4 — Allowed Amount Lower Than Billed (80% UCR Cap)",
+      "description": "Insurer fee schedules allow 80% of billed surgical charges (₹3,60,000 allowed vs ₹4,50,000 billed), illustrating contractual write-off accounting.",
+      "overrides": {
+        "PLAN-A-INS1": {
+          "procedure_coverage": {
+            "29888": {"allowed_ratio": "0.80"},
+            "29881": {"allowed_ratio": "0.80"}
+          }
+        },
+        "PLAN-B-INS2": {
+          "procedure_coverage": {
+            "29888": {"allowed_ratio": "0.80"},
+            "29881": {"allowed_ratio": "0.80"}
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "primary_api_failure_pending_eob",
+      "name": "Scenario 5 — Primary Insurer API Outage (Missing EOB Guard)",
+      "description": "Simulates Insurer 2 Primary API unavailability so secondary adjudication is safely blocked in PENDING_PRIMARY_EOB state.",
+      "overrides": {
+        "simulate_primary_failure": true
+      }
+    }
+  ]
+}

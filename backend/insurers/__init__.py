@@ -1,0 +1,1 @@
+"""Mock insurance infrastructure package."""
